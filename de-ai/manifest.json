@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "De-AI Search",
+  "version": "1.0.0",
+  "author": "Shiva Kerdel",
+  "homepage_url": "https://github.com/s-kerdel/de-ai",
+  "description": "Automatically appends -ai to search queries to filter out AI-augmented results",
+  "icons": {
+    "16": "icons/icon-enabled-16.png",
+    "48": "icons/icon-enabled-48.png",
+    "128": "icons/icon-enabled-128.png"
+  },
+  "permissions": [
+    "storage",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "*://www.google.com/*",
+    "*://www.google.co.uk/*",
+    "*://www.google.de/*",
+    "*://www.google.fr/*",
+    "*://www.google.es/*",
+    "*://www.google.it/*",
+    "*://www.google.nl/*",
+    "*://www.google.pl/*",
+    "*://www.google.com.br/*",
+    "*://www.google.ca/*",
+    "*://www.google.com.au/*",
+    "*://www.bing.com/*",
+    "*://search.brave.com/*",
+    "*://duckduckgo.com/*",
+    "*://search.yahoo.com/*",
+    "*://www.ecosia.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "De-AI Search"
+  }
+}
