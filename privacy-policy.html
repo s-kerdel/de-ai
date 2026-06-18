@@ -34,10 +34,10 @@
 <body>
   <div class="container">
     <h1>Privacy Policy for De-AI Search</h1>
-    <p class="meta">Last Updated: June 7, 2026<br>Extension version: 1.0.0</p>
+    <p class="meta">Last Updated: June 18, 2026<br>Extension version: 1.1.0</p>
 
     <h2>Overview</h2>
-    <p>De-AI Search is a browser extension that automatically appends "-ai" to your search queries to help filter out AI-augmented results. We are committed to protecting your privacy. This extension does not collect, store, or transmit any personal data to external servers.</p>
+    <p>De-AI Search is a browser extension that automatically adjusts search engine settings to filter out AI-generated results. We are committed to protecting your privacy. This extension does not collect, store, or transmit any personal data to external servers.</p>
 
     <h2>Data Collection</h2>
     <p>De-AI Search does not collect any personal data. We do not:</p>
@@ -49,14 +49,20 @@
       <li>Share any information with third parties</li>
     </ul>
 
-    <h2>Local Storage</h2>
-    <p>The extension stores only one piece of information locally on your device: whether the extension is enabled or disabled. This preference is stored using Chrome's built-in storage API and never leaves your browser.</p>
+    <h2>Local Storage &amp; Cookies</h2>
+    <p>The extension stores the following data locally on your device:</p>
+    <ul>
+      <li><strong>Extension preference:</strong> Whether the extension is enabled or disabled, stored using Chrome's built-in storage API.</li>
+      <li><strong>Search engine settings:</strong> Cookies and localStorage values on supported search engine domains to persist your AI filtering preferences. These are first-party cookies set directly on each search engine's domain.</li>
+    </ul>
+    <p>None of this data ever leaves your browser or is transmitted externally.</p>
 
     <h2>Permissions</h2>
     <p>De-AI Search requires the following permissions to function:</p>
     <ul>
       <li><strong>Storage:</strong> Used to remember your enabled/disabled preference locally on your device. This data is never transmitted externally.</li>
-      <li><strong>Web Navigation:</strong> Used to detect when you navigate to a search engine so the extension can modify the search query before the page loads.</li>
+      <li><strong>Web Navigation:</strong> Used to detect when you navigate to a search engine so the extension can modify the search URL before the page loads.</li>
+      <li><strong>Cookies:</strong> Used to set AI-filtering preferences as cookies on supported search engine domains. These cookies are only set on the search engines listed below and are never read or transmitted by the extension.</li>
       <li><strong>Host Permissions (Search Engines):</strong> The extension has access to the following search engine domains exclusively:
         <ul>
           <li>Google (google.com, google.co.uk, google.de, google.fr, google.es, google.it, google.nl, google.pl, google.com.br, google.ca, google.com.au)</li>
@@ -71,7 +77,7 @@
     </ul>
 
     <h2>How It Works</h2>
-    <p>When you perform a search on a supported search engine, De-AI Search intercepts the navigation and appends "-ai" to your search query. This happens entirely within your browser. Your original search query is not recorded or transmitted anywhere.</p>
+    <p>When you perform a search on a supported search engine, De-AI Search adjusts the search settings to filter out AI-generated results. Depending on the search engine, this may involve modifying URL parameters, setting cookies, or adjusting localStorage values. All of this happens entirely within your browser. Your search queries are not recorded or transmitted anywhere.</p>
 
     <h2>Data Security</h2>
     <p>Since we do not collect any data, there is no data to secure, breach, or misuse. All functionality operates locally within your browser.</p>
